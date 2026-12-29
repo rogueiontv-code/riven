@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "riven-test",
+  "version": "1.0.0",
+  "name": "Riven Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["com.rogueion.riven.test.RivenTests"]
+  }
+}
