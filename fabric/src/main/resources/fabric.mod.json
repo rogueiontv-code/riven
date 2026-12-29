@@ -9,6 +9,7 @@
     "homepage": "https://ionwiki.rogueion-tv.workers.dev"
   },
   "license": "${license}",
+  "icon": "assets/riven/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": ["com.rogueion.riven.fabric.RivenFabric"]
